@@ -14,7 +14,7 @@ Sử dụng onChange() để bắt sự kiện mỗi khi nội dung của TextEd
 ## 2. LazyVGrid và LazyHGrid
 Trước đây trên iOS 13, chúng ta đã có thể dùng List để thay thế UITableView, nhưng lại không có View nào tương ứng để thay thế UICollectionView. Từ iOS 14, SwiftUI đã được thêm 2 View mới là LazyVGrid và LazyHGrid để thay thế cho UICollectionView trong UIKit.
 
-### Các khái niệm cơ bản trong SwiftUI grid layout:
+Các khái niệm cơ bản trong SwiftUI grid layout:
 **1. GridItem**
 Trong grid layout SwiftUI mỗi phần tử được gọi là GridItem. Chúng ta có thể thay đổi size, spacing và căn chỉnh từng GridItem trong parent view. 
 Có 3 loại GridItem:
