@@ -20,7 +20,7 @@ Trong grid layout SwiftUI mỗi phần tử được gọi là GridItem. Chúng 
 Có 3 loại GridItem:
 * **Fixed** — Phần tử có kích thước cố định bất kể hướng hay kích thước màn hình.
 * **Flexible** — Linh hoạt để tự thay đổi kích thước theo không gian có sẵn.
-* **Adaptive** — Có thể thích ứng với kích thước hoặc hướng màn hình, với chiều rộng hoặc chiều cao tối thiểu được cung cấp. 
+* **Adaptive** — Có thể thích ứng với kích thước hoặc hướng màn hình, với chiều rộng hoặc chiều cao tối thiểu được cung cấp.
 Ví dụ: nó có thể là hai cột trên iPhone, nhưng trên iPad, nó thích ứng với kích thước nhất định và làm cho nó thành ba cột
 
 ## 3. LazyVStack và LazyHStack
