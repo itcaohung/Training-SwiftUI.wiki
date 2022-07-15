@@ -20,14 +20,14 @@ Các khái niệm cơ bản trong SwiftUI grid layout:
 Trong grid layout SwiftUI mỗi phần tử được gọi là GridItem. Chúng ta có thể thay đổi size, spacing và căn chỉnh từng GridItem trong parent view. 
 Có 3 loại GridItem:
 * **Fixed** — Phần tử có kích thước cố định bất kể hướng hay kích thước màn hình.
-`var items: [GridItem] = Array(repeating: .init(.fixed(120)), count: 2)`
+> `var items: [GridItem] = Array(repeating: .init(.fixed(120)), count: 2)`
 
 * **Flexible** — Linh hoạt để tự thay đổi kích thước theo không gian có sẵn.
-`var items: [GridItem] = Array(repeating: .init(.flexible()), count: 2)`
+> `var items: [GridItem] = Array(repeating: .init(.flexible()), count: 2)`
 
 * **Adaptive** — Có thể thích ứng với kích thước hoặc hướng màn hình, với chiều rộng hoặc chiều cao tối thiểu được cung cấp.
 Ví dụ: nó có thể là hai cột trên iPhone, nhưng trên iPad, nó thích ứng với kích thước nhất định và làm cho nó thành ba cột.
-`var items: [GridItem] = Array(repeating: .init(.adaptive(minimum: 120)), count: 2)`
+> `var items: [GridItem] = Array(repeating: .init(.adaptive(minimum: 120)), count: 2)`
 
 **2. LazyVGrid**
 
@@ -35,7 +35,7 @@ LazyVGrid là một dạng view vùng chứa và sắp xếp các child views c�
 
 LazyVGrid có thể được chia thành nhiều cột tuỳ theo yêu cầu của bạn. API mang lại sự linh hoạt để config size của phần tử hoặc làm cho nó trở nên flexible hoặc adaptive.
 
-`init(columns: [GridItem], alignment: HorizontalAlignment = .center, spacing: CGFloat? = nil, pinnedViews: PinnedScrollableViews = .init(), @ViewBuilder content: () -> Content)`
+> `init(columns: [GridItem], alignment: HorizontalAlignment = .center, spacing: CGFloat? = nil, pinnedViews: PinnedScrollableViews = .init(), @ViewBuilder content: () -> Content)`
 
 **3. LazyHGrid**
 LazyHGrid có thể được chia thành nhiều hàng. Các tính năng và sử dụng tương tự như LazyVGrid.
