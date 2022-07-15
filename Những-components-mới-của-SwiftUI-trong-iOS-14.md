@@ -59,6 +59,25 @@ PinnedScrollableViews là list các headers "ghim" bên dưới navigation title
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/2113816/179153636-ba1e288c-6172-4582-89ec-923382eb8747.png">
 
 ## 3. LazyVStack và LazyHStack
+
+Theo mặc định, VStack và HStack của SwiftUI tải lên trước tất cả content của chúng, điều này có thể sẽ chậm nếu bạn sử dụng chúng trong chế độ scroll view. Nếu bạn muốn tải nội dung một cách lazily - tức là chỉ khi nó scrolling vào khu vực có thể nhìn thấy, bạn nên sử dụng LazyVStack và LazyHStack.
+
+**LazyVStack**
+
+View sắp xếp các items con theo chiều dọc, chỉ khởi tạo các items khi cần thiết. LazyVStack không tạo các mục cho đến khi nó cần hiển thị items trên màn hình.
+
+Trong ví dụ sau, một ScrollView chứa một LazyVStack bao gồm một hàng dọc các text views. Stack căn chỉnh với cạnh trên cùng của ScrollView và sử dụng spacing mặc định giữa các text views.
+
+<img width="730" alt="image" src="https://user-images.githubusercontent.com/2113816/179162517-c17c1a28-45bd-403e-bdd2-9daeddc8ee0a.png">
+
+
+**LazyHStack**
+
+Tường tự LazyVStack LazyVStack là view sắp xếp các items con theo chiều ngang, chỉ khởi tạo các items khi cần thiết. LazyVStack không tạo các mục cho đến khi nó cần hiển thị items trên màn hình.
+
+<img width="730" alt="image" src="https://user-images.githubusercontent.com/2113816/179164679-02565d59-87cc-4e14-bf26-4b23fcf784ce.png">
+
+
 ## 4. ColorPicker
 
 
