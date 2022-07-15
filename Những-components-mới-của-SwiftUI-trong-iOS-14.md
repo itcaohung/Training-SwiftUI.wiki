@@ -12,6 +12,7 @@ Sử dụng onChange() để bắt sự kiện mỗi khi nội dung của TextEd
 
 
 ## 2. LazyVGrid và LazyHGrid
+
 Trước đây trên iOS 13, chúng ta đã có thể dùng List để thay thế UITableView, nhưng lại không có View nào tương ứng để thay thế UICollectionView. Từ iOS 14, SwiftUI đã được thêm 2 View mới là LazyVGrid và LazyHGrid để thay thế cho UICollectionView trong UIKit.
 
 Các khái niệm cơ bản trong SwiftUI grid layout:
@@ -59,3 +60,6 @@ PinnedScrollableViews là list các headers "ghim" bên dưới navigation title
 
 ## 3. LazyVStack và LazyHStack
 ## 4. ColorPicker
+
+Refer: 
+* https://blog.logrocket.com/understanding-the-swiftui-grid-layout/
