@@ -84,7 +84,7 @@ Một control được sử dụng để chọn màu từ giao diện người d
 
 <img width="730" alt="image" src="https://user-images.githubusercontent.com/2113816/179166815-a05c9f1e-34cb-4932-855a-f7bf60637a30.png">
 
-<img width="730" alt="image" src="https://user-images.githubusercontent.com/2113816/179166889-ce6809c9-ee7a-46d0-b52d-92a3ea680927.png">
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/2113816/179166889-ce6809c9-ee7a-46d0-b52d-92a3ea680927.png">
 
 ***
 Tham khảo: 
