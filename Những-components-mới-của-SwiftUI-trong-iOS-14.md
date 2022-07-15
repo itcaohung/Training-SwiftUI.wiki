@@ -27,7 +27,6 @@ Có 3 loại GridItem:
 
 * **Adaptive** — Có thể thích ứng với kích thước hoặc hướng màn hình, với chiều rộng hoặc chiều cao tối thiểu được cung cấp.
 Ví dụ: nó có thể là hai cột trên iPhone, nhưng trên iPad, nó thích ứng với kích thước nhất định và làm cho nó thành ba cột.
-
 `var items: [GridItem] = Array(repeating: .init(.adaptive(minimum: 120)), count: 2)`
 
 **2. LazyVGrid**
