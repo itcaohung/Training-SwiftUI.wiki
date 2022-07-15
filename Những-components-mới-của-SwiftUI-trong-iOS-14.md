@@ -55,6 +55,7 @@ PinnedScrollableViews là list các headers "ghim" bên dưới navigation title
 
 <img width="730" alt="image" src="https://user-images.githubusercontent.com/2113816/179149780-98b661ff-daa6-44a9-bb20-bb691be31484.png">
 
+<img width="730" alt="image" src="https://user-images.githubusercontent.com/2113816/179153636-ba1e288c-6172-4582-89ec-923382eb8747.png">
 
 ## 3. LazyVStack và LazyHStack
 ## 4. ColorPicker
