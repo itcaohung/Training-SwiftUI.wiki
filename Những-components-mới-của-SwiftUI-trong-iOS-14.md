@@ -83,6 +83,6 @@ Tường tự LazyVStack LazyVStack là view sắp xếp các items con theo chi
 
 
 ***
-Refer: 
+Tham khảo: 
 * https://blog.logrocket.com/understanding-the-swiftui-grid-layout/
 * https://www.hackingwithswift.com/articles/221/whats-new-in-swiftui-for-ios-14
