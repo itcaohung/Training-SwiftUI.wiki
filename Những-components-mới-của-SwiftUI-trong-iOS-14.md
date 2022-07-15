@@ -5,6 +5,7 @@ TextEditor là một dạng View trong SwiftUI cho phép bạn hiển thị và 
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/2113816/178921975-bb18b0de-feb6-49c1-95e1-79e757492a4b.png">
 
 Các config cơ bản cho TextEditor 
+
 <img width="650" alt="image" src="https://user-images.githubusercontent.com/2113816/178933799-edd0b7f4-d887-4beb-b14c-36b353ed40f2.png">
 
 Sử dụng onChange() để bắt sự kiện mỗi khi nội dung của TextEditor thay đổi
