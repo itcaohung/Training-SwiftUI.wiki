@@ -23,5 +23,18 @@ Có 3 loại GridItem:
 * **Adaptive** — Có thể thích ứng với kích thước hoặc hướng màn hình, với chiều rộng hoặc chiều cao tối thiểu được cung cấp.
 Ví dụ: nó có thể là hai cột trên iPhone, nhưng trên iPad, nó thích ứng với kích thước nhất định và làm cho nó thành ba cột
 
+**2. LazyVGrid**
+LazyVGrid là một dạng view vùng chứa và sắp xếp các child views của nó trong một grid theo chiều dọc, chỉ khởi tạo các views này khi cần thiết.
+
+LazyVGrid có thể được chia thành nhiều cột tuỳ theo yêu cầu của bạn. API mang lại sự linh hoạt để config size của phần tử hoặc làm cho nó trở nên flexible hoặc adaptive.
+
+`init(columns: [GridItem], alignment: HorizontalAlignment = .center, spacing: CGFloat? = nil, pinnedViews: PinnedScrollableViews = .init(), @ViewBuilder content: () -> Content)`
+
+**3. LazyHGrid**
+LazyHGrid có thể được chia thành nhiều hàng. Các tính năng và sử dụng tương tự như LazyVGrid.
+
+LazyHGrid chứa các thông số tương tự để tùy chỉnh: row để định vị cho từng mục, căn chỉnh trong view, khoảng cách giữa grid và next item trong view và các views được ghim vào liên kết với scroll view.
+
+
 ## 3. LazyVStack và LazyHStack
 ## 4. ColorPicker
