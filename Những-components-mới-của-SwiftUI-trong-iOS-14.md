@@ -16,14 +16,21 @@ Trước đây trên iOS 13, chúng ta đã có thể dùng List để thay th�
 
 Các khái niệm cơ bản trong SwiftUI grid layout:
 **1. GridItem**
+
 Trong grid layout SwiftUI mỗi phần tử được gọi là GridItem. Chúng ta có thể thay đổi size, spacing và căn chỉnh từng GridItem trong parent view. 
 Có 3 loại GridItem:
 * **Fixed** — Phần tử có kích thước cố định bất kể hướng hay kích thước màn hình.
+`var items: [GridItem] = Array(repeating: .init(.fixed(120)), count: 2)`
+
 * **Flexible** — Linh hoạt để tự thay đổi kích thước theo không gian có sẵn.
+`var items: [GridItem] = Array(repeating: .init(.flexible()), count: 2)`
+
 * **Adaptive** — Có thể thích ứng với kích thước hoặc hướng màn hình, với chiều rộng hoặc chiều cao tối thiểu được cung cấp.
 Ví dụ: nó có thể là hai cột trên iPhone, nhưng trên iPad, nó thích ứng với kích thước nhất định và làm cho nó thành ba cột
+`var items: [GridItem] = Array(repeating: .init(.adaptive(minimum: 120)), count: 2)`
 
 **2. LazyVGrid**
+
 LazyVGrid là một dạng view vùng chứa và sắp xếp các child views của nó trong một grid theo chiều dọc, chỉ khởi tạo các views này khi cần thiết.
 
 LazyVGrid có thể được chia thành nhiều cột tuỳ theo yêu cầu của bạn. API mang lại sự linh hoạt để config size của phần tử hoặc làm cho nó trở nên flexible hoặc adaptive.
