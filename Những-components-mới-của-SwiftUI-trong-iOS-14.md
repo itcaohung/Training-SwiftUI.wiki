@@ -38,14 +38,14 @@ LazyVGrid có thể được chia thành nhiều cột tuỳ theo yêu cầu c�
 
 > `init(columns: [GridItem], alignment: HorizontalAlignment = .center, spacing: CGFloat? = nil, pinnedViews: PinnedScrollableViews = .init(), @ViewBuilder content: () -> Content)`
 
-![image](https://user-images.githubusercontent.com/2113816/179148762-26fe8094-d6b0-4626-b7f8-36a2af32f449.png)
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/2113816/179148762-26fe8094-d6b0-4626-b7f8-36a2af32f449.png">
 
 **3. LazyHGrid**
 LazyHGrid có thể được chia thành nhiều hàng. Các tính năng và sử dụng tương tự như LazyVGrid.
 
 LazyHGrid chứa các thông số tương tự để tùy chỉnh: row để định vị cho từng mục, căn chỉnh trong view, khoảng cách giữa grid và next item trong view và các views được ghim vào liên kết với scroll view.
 
-![image](https://user-images.githubusercontent.com/2113816/179148784-63593fb6-5563-4054-9e13-13e032e8195f.png)
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/2113816/179148784-63593fb6-5563-4054-9e13-13e032e8195f.png">
 
 ## 3. LazyVStack và LazyHStack
 ## 4. ColorPicker
