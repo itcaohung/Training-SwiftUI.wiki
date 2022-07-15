@@ -85,6 +85,14 @@ Một control được sử dụng để chọn màu từ giao diện người d
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/2113816/179166889-ce6809c9-ee7a-46d0-b52d-92a3ea680927.png">
 
+## 5. ToolbarItem
+
+toolbar() của SwiftUI update để cho phép đặt các button items ở phía trên trên hoặc dưới, nhưng chỉ khi view được nhúng bên trong NavigationView.
+
+Nếu bạn muốn đặt các buttons vào toolbar ở cuối màn hình, hãy sử dụng toolbar(), sau đó tạo ToolbarItem với placement .bottomBar, như sau:
+
+<img width="730" alt="image" src="https://user-images.githubusercontent.com/2113816/179181556-92d2366c-f6a6-4699-a175-b2cdd6c61f36.png">
+
 ***
 Tham khảo: 
 * https://blog.logrocket.com/understanding-the-swiftui-grid-layout/
