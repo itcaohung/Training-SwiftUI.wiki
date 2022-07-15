@@ -61,5 +61,8 @@ PinnedScrollableViews là list các headers "ghim" bên dưới navigation title
 ## 3. LazyVStack và LazyHStack
 ## 4. ColorPicker
 
+
+
+***
 Refer: 
 * https://blog.logrocket.com/understanding-the-swiftui-grid-layout/
