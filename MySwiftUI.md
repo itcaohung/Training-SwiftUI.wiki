@@ -16,9 +16,17 @@ Có 3 loại stacks trong SwiftUI:
 * **ZStack** thì có propertie là _Alignment_.
 
 #### — Alignment:
-* ._leading_ — align views từ trái.
+##### VStack
 * ._center_ — align ở giữa.
-* ._trailing_ — align views phải.
+* ._leading_ — align views từ trái.
+* ._trailing_ — align views từ phải.
+
+##### HStack
+* ._center_ — align ở giữa.
+* ._top_ — align views từ top.
+* ._bottom_ — align views từ top.
+* ._firstTextBaseline_.
+* ._lastTextBaseline_.
 
 #### — Spacing: 
 * Xác định khoảng không gian giữa các subviews trong stack.
