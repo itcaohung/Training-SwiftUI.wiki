@@ -86,28 +86,22 @@ Các khái niệm cơ bản trong SwiftUI grid layout:
 Trong grid layout SwiftUI mỗi phần tử được gọi là GridItem. Chúng ta có thể thay đổi size, spacing và căn chỉnh từng GridItem trong parent view. 
 Có 3 loại GridItem:
 * **Fixed** — Phần tử có kích thước cố định bất kể hướng hay kích thước màn hình.
-> `var items: [GridItem] = Array(repeating: .init(.fixed(120)), count: 2)`
 
 * **Flexible** — Linh hoạt để tự thay đổi kích thước theo không gian có sẵn.
-> `var items: [GridItem] = Array(repeating: .init(.flexible()), count: 2)`
 
 * **Adaptive** — Có thể thích ứng với kích thước hoặc hướng màn hình, với chiều rộng hoặc chiều cao tối thiểu được cung cấp.
-Ví dụ: nó có thể là hai cột trên iPhone, nhưng trên iPad, nó thích ứng với kích thước nhất định và làm cho nó thành ba cột.
-> `var items: [GridItem] = Array(repeating: .init(.adaptive(minimum: 120)), count: 2)`
 
 **2. LazyVGrid**
 
-LazyVGrid là một dạng view vùng chứa và sắp xếp các child views của nó trong một grid theo chiều dọc, chỉ khởi tạo các views này khi cần thiết.
+* LazyVGrid là một dạng view vùng chứa và sắp xếp các child views của nó trong một grid theo chiều dọc, chỉ khởi tạo các views này khi cần thiết.
 
-LazyVGrid có thể được chia thành nhiều cột tuỳ theo yêu cầu của bạn. API mang lại sự linh hoạt để config size của phần tử hoặc làm cho nó trở nên flexible hoặc adaptive.
-
-> `init(columns: [GridItem], alignment: HorizontalAlignment = .center, spacing: CGFloat? = nil, pinnedViews: PinnedScrollableViews = .init(), @ViewBuilder content: () -> Content)`
+* LazyVGrid có thể được chia thành nhiều cột tuỳ theo yêu cầu của bạn. API mang lại sự linh hoạt để config size của phần tử hoặc làm cho nó trở nên flexible hoặc adaptive.
 
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/2113816/179148762-26fe8094-d6b0-4626-b7f8-36a2af32f449.png">
 
 **3. LazyHGrid**
-LazyHGrid có thể được chia thành nhiều hàng. Các tính năng và sử dụng tương tự như LazyVGrid.
+* LazyHGrid có thể được chia thành nhiều hàng. Các tính năng và sử dụng tương tự như LazyVGrid.
 
-LazyHGrid chứa các thông số tương tự để tùy chỉnh: row để định vị cho từng mục, căn chỉnh trong view, khoảng cách giữa grid và next item trong view và các views được ghim vào liên kết với scroll view.
+* LazyHGrid chứa các thông số tương tự để tùy chỉnh: row để định vị cho từng mục, căn chỉnh trong view, khoảng cách giữa grid và next item trong view và các views được ghim vào liên kết với scroll view.
 
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/2113816/179148784-63593fb6-5563-4054-9e13-13e032e8195f.png">
