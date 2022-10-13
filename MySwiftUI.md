@@ -75,6 +75,11 @@ Tường tự LazyVStack LazyVStack là view sắp xếp các items con theo chi
 
 ***
 
+# Fixed Grid
+**Chú ý:** Không giống như LazyHGrid và LazyVGrid, một Grid thuần túy tải tất cả các views của nó ngay lập tức, vì vậy hãy cân nhắc khi sử dụng cho trường hợp hiển thị nhiều views bên trong.
+
+***
+
 # LazyVGrid và LazyHGrid
 
 Trước đây trên iOS 13, chúng ta đã có thể dùng List để thay thế UITableView, nhưng lại không có View nào tương ứng để thay thế UICollectionView. Từ iOS 14, SwiftUI đã được thêm 2 View mới là LazyVGrid và LazyHGrid để thay thế cho UICollectionView trong UIKit.
